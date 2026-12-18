@@ -22,8 +22,7 @@ fun LibraryNavGraph() {
         }
         composable(
             route = "detail/{bookId}",
-            arguments = listOf(navArgument("bookId")
-            { type = NavType.StringType })
+            arguments = listOf(navArgument("bookId") { type = NavType.StringType })
         ) {entry ->
             val id = entry.arguments?.getString("bookId")
             val book = sampleBooks.firstOrNull { it.id == id }
